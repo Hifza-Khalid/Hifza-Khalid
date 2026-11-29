@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Living life in style also means living a life of balance. - Jim Rohn
+It's not what we do once in a while that shapes our lives, but what we do consistently. - Tony Robbins
 
 <!-- QUOTE-END -->
 
