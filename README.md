@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-It's not what we do once in a while that shapes our lives, but what we do consistently. - Tony Robbins
+There can be no greater gift than that of giving one's time and energy to help others without expecting anything in return. - Nelson Mandela
 
 <!-- QUOTE-END -->
 
