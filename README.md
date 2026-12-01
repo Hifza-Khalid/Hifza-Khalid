@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-There can be no greater gift than that of giving one's time and energy to help others without expecting anything in return. - Nelson Mandela
+The best investment you can make, is an investment in yourself... The more you learn, the more you'll earn. - Warren Buffett
 
 <!-- QUOTE-END -->
 
