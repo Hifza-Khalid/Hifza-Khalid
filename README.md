@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-The best investment you can make, is an investment in yourself... The more you learn, the more you'll earn. - Warren Buffett
+The more you know, the more you know you don't know. - Aristotle
 
 <!-- QUOTE-END -->
 
