@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-The more you know, the more you know you don't know. - Aristotle
+Nature does not hurry, yet everything is accomplished. - Lao Tzu
 
 <!-- QUOTE-END -->
 
