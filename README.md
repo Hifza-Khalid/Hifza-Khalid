@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Nature does not hurry, yet everything is accomplished. - Lao Tzu
+Our view of the world is truly shaped by what we decide to hear. - William James
 
 <!-- QUOTE-END -->
 
