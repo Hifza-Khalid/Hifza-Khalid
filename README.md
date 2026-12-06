@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Our view of the world is truly shaped by what we decide to hear. - William James
+The day is for honest men, the night for thieves. - Euripides
 
 <!-- QUOTE-END -->
 
