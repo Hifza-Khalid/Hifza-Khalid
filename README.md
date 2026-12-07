@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-The day is for honest men, the night for thieves. - Euripides
+Force has no place where there is need of skill. - Herodotus
 
 <!-- QUOTE-END -->
 
