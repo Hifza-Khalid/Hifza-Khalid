@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Force has no place where there is need of skill. - Herodotus
+Keep your dreams, you never know when you might need them. - Carlos Ruiz Zafon
 
 <!-- QUOTE-END -->
 
