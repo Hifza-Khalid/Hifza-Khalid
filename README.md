@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Keep your dreams, you never know when you might need them. - Carlos Ruiz Zafon
+The friend is the man who knows all about you, and still likes you. - Elbert Hubbard
 
 <!-- QUOTE-END -->
 
