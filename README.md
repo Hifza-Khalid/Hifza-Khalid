@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Take the high road; it's far less crowded. - Warren Buffett
+To be great is to be misunderstood. - Ralph Waldo Emerson
 
 <!-- QUOTE-END -->
 
