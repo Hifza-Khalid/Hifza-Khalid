@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Disobedience is the true foundation of liberty. The obedient must be slaves. - Henry David Thoreau
+
 
 <!-- QUOTE-END -->
 
