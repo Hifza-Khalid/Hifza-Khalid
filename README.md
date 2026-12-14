@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-
+Your business is not to 'get somewhere' - it is to be here. - Dan Millman
 
 <!-- QUOTE-END -->
 
