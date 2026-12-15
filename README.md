@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Your business is not to 'get somewhere' - it is to be here. - Dan Millman
+Expect the best of yourself, and then do what is necessary to make it a reality. - Ralph Marston
 
 <!-- QUOTE-END -->
 
