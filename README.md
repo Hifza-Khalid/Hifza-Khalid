@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Expect the best of yourself, and then do what is necessary to make it a reality. - Ralph Marston
+A good character is the best tombstone. Carve your name on hearts, not on marble. - Charles Spurgeon
 
 <!-- QUOTE-END -->
 
