@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-A good character is the best tombstone. Carve your name on hearts, not on marble. - Charles Spurgeon
+If you don't have time to do it right, when will you have time to do it over? - John Wooden
 
 <!-- QUOTE-END -->
 
