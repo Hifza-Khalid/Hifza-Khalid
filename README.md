@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-If you don't have time to do it right, when will you have time to do it over? - John Wooden
+The truly rich men are the ones who have health, loved ones and a work they love. - Maxime Lagace
 
 <!-- QUOTE-END -->
 
