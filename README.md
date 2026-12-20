@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Life is not just the passing of time. Life is the collection of experiences and their intensity. - Jim Rohn
+Don't watch the clock; do what it does. Keep going. - Colin R. Davis
 
 <!-- QUOTE-END -->
 
