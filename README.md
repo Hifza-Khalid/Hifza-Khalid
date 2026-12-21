@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Don't watch the clock; do what it does. Keep going. - Colin R. Davis
+It's the little things done consistently over time, straight from your heart, that have the greatest impact. - Unknown
 
 <!-- QUOTE-END -->
 
