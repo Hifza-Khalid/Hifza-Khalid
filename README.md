@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-It's the little things done consistently over time, straight from your heart, that have the greatest impact. - Unknown
+No kind action ever stops with itself. One kind action leads to another. Good example is followed. - Amelia Earhart
 
 <!-- QUOTE-END -->
 
