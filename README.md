@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-No kind action ever stops with itself. One kind action leads to another. Good example is followed. - Amelia Earhart
+Life is not just the passing of time. Life is the collection of experiences and their intensity. - Jim Rohn
 
 <!-- QUOTE-END -->
 
