@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Life is not just the passing of time. Life is the collection of experiences and their intensity. - Jim Rohn
+Life is like riding a bicycle. To keep your balance you must keep moving. - Albert Einstein
 
 <!-- QUOTE-END -->
 
