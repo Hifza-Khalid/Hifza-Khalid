@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-It's very strange that the people you love are often the people you're most cruel to. - Kenneth Branagh
+It is not as important how we start, but how we finish. - Joyce Meyer
 
 <!-- QUOTE-END -->
 
