@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-It is not as important how we start, but how we finish. - Joyce Meyer
+Peace is not the absence of conflict, but the ability to cope with it. - Unknown
 
 <!-- QUOTE-END -->
 
