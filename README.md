@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Peace is not the absence of conflict, but the ability to cope with it. - Unknown
+Who you are is defined by what you're willing to struggle for. - Mark Manson
 
 <!-- QUOTE-END -->
 
