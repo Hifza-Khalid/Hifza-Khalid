@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Who you are is defined by what you're willing to struggle for. - Mark Manson
+There is no value in anything until it is finished. - Genghis Khan
 
 <!-- QUOTE-END -->
 
