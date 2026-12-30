@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-There is no value in anything until it is finished. - Genghis Khan
+Honesty is a very expensive gift, Don't expect it from cheap people. - Warren Buffett
 
 <!-- QUOTE-END -->
 
