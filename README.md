@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-Honesty is a very expensive gift, Don't expect it from cheap people. - Warren Buffett
+It's the possibility of having a dream come true that makes life interesting. - Paulo Coelho
 
 <!-- QUOTE-END -->
 
