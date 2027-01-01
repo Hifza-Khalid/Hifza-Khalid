@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Hifza-Khalid/Hifza-Khalid/blob/main/Hifza_banner.jfif" alt="Github Banner">
+  <img src="https://github.com/Hifza-Khalid/Hifza-Khalid/blob/main/banner1.jpeg" alt="Github Banner">
 </p>
 
 <h1 align="center">Hi <img src="https://user-images.githubusercontent.com/77437944/191389342-83d871d5-81f5-4959-9aa6-c316e142f11a.gif" width="50px">,I'm Hifza Khalid</h1>
