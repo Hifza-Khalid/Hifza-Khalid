@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-It's the possibility of having a dream come true that makes life interesting. - Paulo Coelho
+The more we value things, the less we value ourselves. - Bruce Lee
 
 <!-- QUOTE-END -->
 
