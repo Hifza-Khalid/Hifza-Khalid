@@ -53,7 +53,7 @@ Welcome to my tech blog! Here, you'll find insightful articles on technology, pr
 
 <!-- QUOTE-START -->
 
-The more we value things, the less we value ourselves. - Bruce Lee
+To arrive at the simplest truth requires years of contemplation. - Isaac Newton
 
 <!-- QUOTE-END -->
 
